@@ -100,4 +100,4 @@ Specific improvement targets will be established after reviewing the baseline da
 - Root causes will not be assumed before analysing the available evidence.
 - Recommendations will be based on the data and assumptions explicitly documented in the project.
 
-This is a simulated business case study created for educational and portfolio purposes. Business data and findings will be identified accordingly.
+
