@@ -1,4 +1,3 @@
-
 # Food Delivery Operations Improvement
 
 ## 1. Project Background
