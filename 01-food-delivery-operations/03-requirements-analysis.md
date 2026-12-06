@@ -12,11 +12,13 @@ The company needs to understand why this is happening and what changes could imp
 
 ### Problem Statement
 
-The increase in delivery time may be linked to the growing number of orders, longer delivery distances and the availability of delivery partners.
+Average delivery time has increased from 15 to 23 minutes. During the same period, order volumes and delivery distances have increased, while delivery partner rejections and customer cancellations have also gone up.
 
-One area that needs further investigation is partner compensation. If delivery partners are travelling longer distances but receiving the same payment, they may be less willing to accept those orders.
+There are several possible reasons for this decline in performance, including increased workload, limited partner availability and longer delivery distances.
 
-This is a possible explanation, not yet a confirmed cause.
+I also want to investigate whether the current payment structure is contributing to higher rejection rates. If partners are travelling longer distances without additional compensation, this could influence their willingness to accept orders.
+
+These are initial assumptions that need to be investigated using operational data and feedback from delivery partners.
 
 ### Project Objectives
 
@@ -143,12 +145,14 @@ These conditions will be used to check whether the requirements have been implem
 - The dashboard should reflect changes in partner activity status.
 - The displayed status should match the information recorded in the system.
 - Status changes should appear on the dashboard within 3 seconds.
+- The system must record the date and time whenever a partner's status changes.
 
 ### AC-02: Order Monitoring
 
 - Incoming orders should be visible by delivery zone.
 - Accepted and rejected orders should be shown separately.
 - The Operations Manager should be able to compare order activity across zones.
+- The Operations Manager must be able to view the number of orders assigned to each delivery partner per hour.
 
 ### AC-03: Delivery Performance
 
