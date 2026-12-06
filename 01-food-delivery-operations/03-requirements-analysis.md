@@ -178,7 +178,7 @@ The following metrics will help determine whether the proposed changes have impr
 | Order rejection rate | 30% | 15% |
 | Cancellation rate | Not available | Reduction against baseline |
 | Average earnings per completed delivery | Not available | Improvement against baseline |
-| Cost per completed order | ₹35 | Evaluate after incentives |
+| Cost per completed order | ₹35 (simulated) | Evaluate after incentives |
 | Delivery partner availability | Not available | Improvement during peak hours |
 | Profit per completed order | Not available | Monitor for financial sustainability |
 
