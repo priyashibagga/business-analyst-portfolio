@@ -63,13 +63,13 @@ These requirements describe what the system should allow the operations team to 
 
 ### FR-01: Track Delivery Partner Availability
 
-The system should track whether delivery partners are available, busy or offline.
+The system should track whether delivery partners are available, busy or offline. The system should also record the time of each status change to support historical availability analysis.
 
 The Operations Manager should be able to see this information for each delivery zone. Partner status should update whenever there is a change, rather than relying only on hourly updates.
 
 ### FR-02: Monitor Orders by Zone
 
-The system should track the number of incoming, accepted and rejected orders in each delivery zone.
+The system should track the number of incoming, accepted and rejected orders in each delivery zone. The system should also track the number of orders assigned to each delivery partner per hour to help identify workload imbalances.
 
 This will help the Operations Manager identify areas where order demand is higher than the available delivery capacity.
 
@@ -174,7 +174,7 @@ The following metrics will help determine whether the proposed changes have impr
 | Order rejection rate | 30% | 15% |
 | Cancellation rate | Not available | Reduction against baseline |
 | Average earnings per completed delivery | Not available | Improvement against baseline |
-| Cost per completed order | ₹35 (simulated) | Evaluate after incentives |
+| Cost per completed order | ₹35 | Evaluate after incentives |
 | Delivery partner availability | Not available | Improvement during peak hours |
 | Profit per completed order | Not available | Monitor for financial sustainability |
 
