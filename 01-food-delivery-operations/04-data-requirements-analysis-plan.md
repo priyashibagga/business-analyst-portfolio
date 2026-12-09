@@ -46,9 +46,11 @@ Partner data is required to understand availability, workload, productivity and 
 - Average delivery duration.
 - Time between completing one delivery and receiving the next assignment.
 - Reasons for going offline.
-- Payment per completed order.
-- Payment per kilometre.
-- Additional incentives.
+- Base payment per completed order.
+- Base payment per kilometre, if applicable.
+- Additional distance-based incentive.
+- Total partner payment.
+- Total incentive expenditure.
 - Average earnings per working hour.
 - Actual working hours per partner.
 
@@ -132,7 +134,7 @@ The following KPIs will be used to evaluate operational performance.
 
 | KPI | Purpose |
 |---|---|
-| Average delivery time | Measures how long orders take to reach customers |
+| Average delivery time | Measures total customer waiting time from order placement to delivery. Partner delivery duration should be measured separately, from order acceptance to delivery. |
 | Order rejection rate | Measures the percentage of assigned orders rejected by partners |
 | Order cancellation rate | Measures the percentage of orders cancelled |
 | Orders per available partner per hour | Measures demand against available delivery capacity |
@@ -150,11 +152,11 @@ The following KPIs will be used to evaluate operational performance.
 
 **Order rejection rate**
 
-(Number of rejected orders ÷ Total orders assigned) × 100
+(Number of rejected partner order offers ÷ Total partner order offers) × 100
 
 **Orders per available partner per hour**
 
-(Number of incoming orders ÷ Number of available partners)
+(Total incoming orders during the hour ÷ Average number of available partners during that hour)
 
 **Partner productivity**
 
