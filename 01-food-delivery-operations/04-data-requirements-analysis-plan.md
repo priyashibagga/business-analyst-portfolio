@@ -174,6 +174,10 @@ The following KPIs will be used to evaluate operational performance.
 
 (Total operating profit ÷ Total completed orders)
 
+**Partner availability rate**
+
+(Average available partners ÷ Total registered partners) × 100
+
 The calculations should use consistent definitions and comparable time periods.
 
 For example, partner productivity should be compared separately by zone and between equivalent weekday and weekend periods.
