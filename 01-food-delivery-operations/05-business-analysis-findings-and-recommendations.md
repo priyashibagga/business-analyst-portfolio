@@ -3,6 +3,7 @@
 ## 1. Key Findings
 
 The analysis of the 20-order sample identified several patterns that may be contributing to order rejections.
+The original business problem involved increasing delivery times from 15 to 23 minutes and rejection rates from 10% to 30%, while the number of available delivery partners remained unchanged. This analysis explores possible contributing factors using a smaller simulated dataset.
 
 ### Zone Comparison
 - Zone A recorded a 40% rejection rate.
@@ -44,6 +45,7 @@ Before implementing changes, the following areas should be investigated:
 Test a distance-based incentive structure to evaluate whether additional compensation for longer-distance orders reduces rejection rates.
 
 The pilot should begin with a small group of delivery partners in Zone A.
+Different incentive amounts should be tested to identify an effective balance between reducing order rejections, improving partner earnings and controlling additional operating costs.
 
 ### Peak-Hour Operations
 
@@ -90,3 +92,9 @@ The incentive structure should only be introduced in another zone if the finding
 This analysis uses a simulated dataset containing 20 order offers. The sample is useful for demonstrating the analytical approach but is not sufficient to establish actual business root causes or predict the impact of a proposed solution.
 
 Real operational data and a controlled pilot would be required before making implementation decisions.
+
+## 7. Business Analyst Conclusion
+
+The analysis suggests that order distance, partner earnings and peak-hour operations may be contributing to order rejections. However, the available data is insufficient to confirm the root causes.
+
+The next step is to investigate operational data, validate assumptions with stakeholders and conduct a controlled pilot. Any solution should improve delivery performance while maintaining fair partner compensation and business profitability.
