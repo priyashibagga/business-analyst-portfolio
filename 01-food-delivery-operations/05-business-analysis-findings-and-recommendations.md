@@ -23,7 +23,7 @@ Peak-hour demand and partner availability should be investigated further.
 - Rejection rates increased across the longer-distance categories.
 - 50% of orders above 6 km were rejected, although this category contained only 2 orders.
 - Three rejections were recorded as distance-related and three as low earnings.
-- Completed orders received the same base payment of ₹35, regardless of distance.
+* Completed orders received the same base payment of ₹35, regardless of distance.
 
 This indicates that distance and partner earnings may be contributing factors. However, further investigation is needed before identifying them as root causes.
 
@@ -76,6 +76,7 @@ The pilot should be evaluated using the following metrics:
 A reduction in rejection rates alone does not establish pilot success. Operational improvements must be evaluated alongside financial outcomes.
 
 If operational performance improves and overall profit increases, the pilot can be considered successful, even if profit per completed order decreases slightly.
+Both profit per completed order and overall profit should be compared before and after the pilot. This helps determine whether the increase in completed orders justifies the additional incentive expenditure.
 
 Further optimisation should be considered where opportunities exist, without compromising fair partner compensation.
 
