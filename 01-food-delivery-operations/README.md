@@ -1,5 +1,5 @@
 # Food Delivery Operations Analysis
-
+ 
 ## Project Overview
 
 This project focuses on analysing operational challenges in a food delivery business where average delivery time increased from 15 minutes to 23 minutes, while order rejection rates increased from 10% to 30%.
