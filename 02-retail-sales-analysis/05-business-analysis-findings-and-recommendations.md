@@ -176,3 +176,41 @@ Management should investigate opportunities to grow the Home Office segment whil
 
 Corporate remains an important contributor to revenue and gross profit. Consumer pricing, costs, and discounting could be reviewed to identify opportunities to improve margins.
 
+
+## 8. Laptop Discount Scenario Analysis
+
+A hypothetical scenario was created to estimate how reducing the average laptop discount in the North region could affect gross profit.
+
+The analysis compares the actual laptop performance in North with a scenario in which the average discount is reduced to 11%, matching the average discount recorded for laptops in East.
+
+### Key Findings
+
+| Metric | North – Actual | North – Scenario |
+|---|---:|---:|
+| Average Discount | 17% | 11% |
+| Revenue | ₹12,47,500 | Assumed to increase |
+| Gross Profit | ₹1,07,500 | Approximately ₹1,99,025 |
+
+The scenario indicates a potential gross profit increase of approximately ₹91,525.
+
+### Business Interpretation
+
+The analysis suggests that reducing the average laptop discount in North could improve gross profit, assuming sales volume, original selling prices, and product costs remain unchanged.
+
+However, this is a hypothetical calculation rather than a forecast. Actual customer demand and sales volume may change if discounts are reduced.
+
+### Business Implication
+
+Management could consider testing a lower laptop discount in North before implementing a broader pricing change.
+
+The test should monitor:
+
+- Laptop sales volume.
+- Revenue.
+- Gross profit.
+- Gross profit margin.
+- Customer response to the revised pricing.
+
+The results should be compared with the existing pricing approach to determine whether the potential profit improvement is achievable without significantly reducing sales.
+
+
