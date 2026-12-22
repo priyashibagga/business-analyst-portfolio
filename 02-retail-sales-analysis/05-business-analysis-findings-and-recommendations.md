@@ -121,4 +121,58 @@ Management should investigate the factors contributing to North's lower margin, 
 
 The performance of South and West may provide useful insights into practices associated with stronger margins. However, further investigation is needed before applying those practices elsewhere.
 
+## 6. Regional Product Performance Analysis
+
+This analysis examines product performance within each region to understand whether differences in product mix may contribute to regional profitability differences.
+
+### Key Findings
+
+- North generated approximately 68.2% of its revenue from laptops.
+- Laptop gross profit margin in North was 8.62%, compared with 14.65% in East.
+- North's other products performed better in terms of margins: Desk at 18.77% and Shoes at 29.11%.
+- South generated stronger margins across its product range, including Headphones at 34.08% and Chairs at 29.67%.
+- West also recorded strong product margins, with Headphones at 33.33% and Chairs at 26.31%.
+
+### Business Interpretation
+
+North's heavy reliance on laptop revenue, combined with the relatively low laptop margin in that region, may be contributing to its lower overall regional margin.
+
+South and West recorded stronger margins across the products sold in those regions.
+
+This suggests that regional product mix and product-level profitability should be considered together when evaluating overall regional performance.
+
+### Business Implication
+
+Management should review laptop pricing, costs, and discounting practices in North.
+
+Regional sales strategies should consider both product demand and profitability rather than focusing only on revenue.
+
+Further investigation would be required to determine whether changes in product mix or pricing would improve regional profitability.
+
+
+## 7. Customer Segment Analysis
+
+This analysis compares revenue, gross profit, and gross profit margins across customer segments.
+
+### Key Findings
+
+| Customer Segment | Revenue | Gross Profit | Gross Profit Margin |
+|---|---:|---:|---:|
+| Consumer | ₹18,57,900 | ₹2,64,900 | 14.26% |
+| Corporate | ₹19,11,925 | ₹3,92,925 | 20.55% |
+| Home Office | ₹3,62,250 | ₹1,13,250 | 31.26% |
+
+### Business Interpretation
+
+- Corporate customers generated the highest revenue and gross profit.
+- Home Office customers had the highest gross profit margin at 31.26%, despite contributing the lowest revenue.
+- Consumer customers generated substantial revenue but had the lowest margin at 14.26%.
+
+The findings show that customer segments contribute differently to overall profitability.
+
+### Business Implication
+
+Management should investigate opportunities to grow the Home Office segment while monitoring whether its current margins can be maintained.
+
+Corporate remains an important contributor to revenue and gross profit. Consumer pricing, costs, and discounting could be reviewed to identify opportunities to improve margins.
 
