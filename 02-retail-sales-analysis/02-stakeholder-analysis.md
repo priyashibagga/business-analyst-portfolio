@@ -1,7 +1,7 @@
 # Stakeholder Analysis – RetailKart Sales Analysis
 
 ## 1. Purpose
-
+ 
 Identify the key stakeholders involved in the profitability analysis, understand their interests, and define the decisions they may make based on the findings.
 
 ## 2. Stakeholder Identification
