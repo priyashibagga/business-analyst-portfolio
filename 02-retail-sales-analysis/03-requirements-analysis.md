@@ -66,7 +66,7 @@ Discount values are treated as percentages.
 
 Overall gross profit margin must be calculated using total gross profit divided by total revenue, not by averaging individual order margins.
 
-7. Assumptions and Constraints
+## 7. Assumptions and Constraints
 
 The dataset contains 120 simulated order records across 12 months.
 
@@ -80,6 +80,6 @@ The analysis is limited to the fields available in the dataset.
 
 No actual customer interviews or stakeholder validation have been conducted.
 
-8. Expected Deliverable
+## 8. Expected Deliverable
 
 An Excel workbook containing the sales dataset, calculated metrics, analytical summaries, PivotTables, charts, and a management dashboard.
