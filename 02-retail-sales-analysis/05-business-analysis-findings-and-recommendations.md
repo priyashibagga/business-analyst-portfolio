@@ -187,7 +187,7 @@ The analysis compares the actual laptop performance in North with a scenario in 
 
 | Metric | North – Actual | North – Scenario |
 |---|---:|---:|
-| Average Discount | 17% | 11% |
+| Average Discount | 17.0833% | 11% |
 | Revenue | ₹12,47,500 | Assumed to increase |
 | Gross Profit | ₹1,07,500 | Approximately ₹1,99,025 |
 
@@ -262,7 +262,7 @@ Management should monitor:
 
 The existing Excel dashboard can serve as a starting point for regular performance reviews.
 
-## 9.1 Recommended Priority
+## Recommended Priority
 
 | Priority | Action | Reason |
 |---|---|---|
