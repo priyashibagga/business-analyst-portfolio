@@ -52,4 +52,34 @@ Define the business, functional, and non-functional requirements for analyzing R
 | Product Gross Profit Margin | Product gross profit divided by product revenue. |
 | Regional Gross Profit Margin | Regional gross profit divided by regional revenue. |
 
-## 6. Business
+## 6. Business Rules
+
+Revenue = Quantity × Sales Price × (1 − Discount).
+
+Total Cost = Quantity × Cost Price.
+
+Gross Profit = Revenue − Total Cost.
+
+Gross Profit Margin = Gross Profit ÷ Revenue.
+
+Discount values are treated as percentages.
+
+Overall gross profit margin must be calculated using total gross profit divided by total revenue, not by averaging individual order margins.
+
+7. Assumptions and Constraints
+
+The dataset contains 120 simulated order records across 12 months.
+
+Each record represents an individual order.
+
+Sales price and cost price are assumed to be per-unit values.
+
+Discount values are assumed to apply to the selling price.
+
+The analysis is limited to the fields available in the dataset.
+
+No actual customer interviews or stakeholder validation have been conducted.
+
+8. Expected Deliverable
+
+An Excel workbook containing the sales dataset, calculated metrics, analytical summaries, PivotTables, charts, and a management dashboard.
